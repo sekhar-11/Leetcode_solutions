@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0896-monotonic-array](https://github.com/sekhar-11/Leetcode_solutions/tree/master/0896-monotonic-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sekhar-11/Leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
